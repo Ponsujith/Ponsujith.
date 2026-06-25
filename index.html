@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+</head>
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">Ponsujith</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Ponsujith</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#education" onclick="toggleMenu()">Education</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </div>
+        </div>
+    </nav>
+    <section id="profile">
+        <div class="section__pic-container">
+            <img src="./assets/profile_pic.png" alt="">
+        </div>
+        <div class="section__text">
+            <p class="section__text__p1">Hello, I'm</p>
+            <h1 class="title">Ponsujith</h1>
+            <p class="section__text__p2">Student</p>
+            <div class="btn-container">
+                <button class="btn btn-color-2" onclick="window.open('./assets/Ponsujith Resume.pdf')">Download CV</button>
+                <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact info</button>
+            </div>
+            <div id="socials-container">
+                <img src="./assets/linkedin.png" alt="My Linked-in profile" class="icon" onclick="location.href='https://linkedin.com/in/ponsujith-ponvel'">
+                <img src="./assets/github.png" alt="My Github profile" class="icon" onclick="location.href='https://github.com/Badviral'">
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <p class="section__text__p1">Get To Know More</p>
+        <h1 class="title">About Me</h1>
+        <div class="section-container">
+            <div class="section__pic-container">
+             <img src="./assets/about-pic.png" alt="about picture" class="about-pic">
+            </div>
+            <div class="about-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <h2 class="about-mark">Debugging Dreams into Reality</h2>
+                        <p>As an impact-driven Software Engineering student, I possess hands-on experience collaborating within teams to code efficiently. I am keen on advancing my development skills further. The transformative potential of software to influence the world drives my enthusiasm, and I aspire to contribute to projects that embody this ethos. My ultimate goal is to synergize my passions for learning, programming, and technology to effect positive change globally, while also serving as an inspiration to others. <br>
+                            <br> I am proficient in a diverse array of skills essential to the dynamic field of software engineering. I effectively lead teams, foster innovation through networking, and tackle challenges with analytical thinking. My resilience enables me to overcome setbacks and grow stronger. Additionally, I prioritize continuous learning, swiftly adapting to new technologies and methodologies to stay ahead of the curve in an ever-evolving landscape.</p>
+                    </div>
+                </div>
+                <!-- <div class="text-container">
+                    <p>I am an impact-driven Software Engineering student with experience coding in teams, looking to further develop my dev skills. I love the potential software has to impact the world around us and would love to work on code that does exactly that. My dream is to combine my passions - learning, programming, and tech - to make a positive difference in the world while inspiring others along the way.</p>
+                </div> -->
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#education'">
+    </section>
+    <section id="education">
+        <h1 class="title">Education</h1>
+        <div class="edu-container">
+            <div class="details-container ">
+                <h1 class="edu-heading">SECONDARY EDUCATION</h1>
+                <img src="./assets/education.png" alt="Eduaction icon" class="edu-check-icon">
+                    <h2>Velammal Vidyalaya Sr. Sec. School</h2>
+                    <h3>SECONDARY SCHOOL (SSC)</h3>
+                    <P>(2020-2021)</P>
+                    <h3>HIGHER SECONDARY SCHOOL (HSC)</h3>
+                    <P>(2022-2023)</P>
+                    <h1 class="edu-heading tertiary-heading">TERTIARY EDUCATION</h1>
+                    <img src="./assets/education.png" alt="Eduaction icon" class="edu-check-icon">
+                    <h2>WAIKATO INSTITUTE OF TECHNOLOGY</h2>
+                    <h3>Currently pursuing Bachelor's in Applied Information Technology (2024-2027)</h3>
+            </div>
+            <div class="details-container edu-details-container">
+                <h1 class="edu-heading">ADDITIONAL CERTIFICATION</h1>
+                <div class="edu-image-mark">
+                    <img src="./assets/education.png" alt="Eduaction icon" class="edu-check-icon">
+                    <h2>BHARATHIDASAN UNIVERSITY(SUITS)</h2>
+                    <h3>WEB DESIGN(2019)</h3>
+                    <p>First Class with Distinction</p>
+                    <h3>MOBILE APP AND WEB DEVELOPMENT(2020)</h3>
+                    <p>First Class with Distinction</p>
+                </div>
+                <div class="edu-image"> 
+                    <img src="./assets/education.png" alt="Eduaction icon" class="edu-check-icon icon-mark">
+                    <h2>CADD CAE COMPUTERS</<h2>
+                    <h3>ADVANCED DIPLOMA IN COMPUTER PROGRAMMING(2023)</h3>
+                    <p>Grade: A++</p>
+                    <h3>FRONTEND WEB DEVELOPMENT(2024)</h3>
+                    <p>Grade: A++</p>
+                </div>
+            </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow ei-mark" onclick="location.href='./#experience'">
+    </section>
+    <section id="experience">
+        <p class="section__text__p1">Explore My</p>
+        <h1 class="title">Experience</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Programming Languages</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon">
+                            <div>
+                                <h3 class="exp-space">C</h3>
+                                <p class="exp-space">Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon">
+                            <div>
+                                <h3 class="exp-space">C++</h3>
+                                <p class="exp-space">Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon">
+                            <div>
+                                <h3 class="exp-space">Python</h3>
+                                <p class="exp-space">Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon">
+                            <div>
+                                <h3 class="exp-space">Java</h3>
+                                <p class="exp-space">Intermediate</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Frontend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon">
+                            <div>
+                                <h3 class="exp-space">HTML</h3>
+                                <p class="exp-space">Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon">
+                            <div>
+                                <h3 class="exp-space">CSS</h3>
+                                <p class="exp-space">Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon">
+                            <div>
+                                <h3 class="exp-space">JavaScript</h3>
+                                <p class="exp-space">Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon">
+                            <div>
+                                <h3 class="exp-space">TypeScript</h3>
+                                <p class="exp-space">Basic</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'">
+    </section>
+    <section id="contact">
+        <p class="section__text__p1">Get in Touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon">
+                <p><a href="mailto: ponsujith2005@gmail.com">ponsujith2005@gmail.com</a>
+                </p>
+            </div>
+            <div class="contact-info-container">
+                <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon">
+                <p><a href="https://linkedin.com/in/ponsujith-ponvel">LinkedIn</a>
+                </p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <p>Copyright &#169; 2024 Ponsujith. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
